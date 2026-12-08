@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f5fa">
+  <title>Category Selection UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-heading">
+      <h1>CATEGORY SELECTION<br>UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="comparison">
+      <div class="demo-column">
+        <h2>BASIC SELECTION</h2>
+        <article class="selection-card basic-card" data-selection="basic">
+          <div class="music-mark" aria-hidden="true">♫</div>
+          <h3>Choose Your Categories</h3>
+          <p class="subtitle">Select the music categories you enjoy.</p>
+          <div class="basic-list">
+            <label class="genre-row">
+              <span class="genre-icon pop-icon">♫</span><span class="genre-name">Pop</span>
+              <input type="checkbox" value="Pop"><span class="basic-check"></span>
+            </label>
+            <label class="genre-row">
+              <span class="genre-icon rock-icon">♬</span><span class="genre-name">Rock</span>
+              <input type="checkbox" value="Rock" checked><span class="basic-check"></span>
+            </label>
+            <label class="genre-row">
+              <span class="genre-icon jazz-icon">♧</span><span class="genre-name">Jazz</span>
+              <input type="checkbox" value="Jazz" checked><span class="basic-check"></span>
+            </label>
+            <label class="genre-row">
+              <span class="genre-icon classical-icon">◉</span><span class="genre-name">Classical</span>
+              <input type="checkbox" value="Classical"><span class="basic-check"></span>
+            </label>
+            <label class="genre-row">
+              <span class="genre-icon hiphop-icon">♩</span><span class="genre-name">Hip-Hop</span>
+              <input type="checkbox" value="Hip-Hop" checked><span class="basic-check"></span>
+            </label>
+            <label class="genre-row">
+              <span class="genre-icon electronic-icon">▥</span><span class="genre-name">Electronic</span>
+              <input type="checkbox" value="Electronic"><span class="basic-check"></span>
+            </label>
+          </div>
+          <button class="continue-btn basic-continue" type="button">Continue</button>
+          <p class="selection-message basic-message" aria-live="polite">Your Favourite Category: Rock, Jazz, Hip-Hop</p>
+        </article>
+      </div>
+
+      <div class="demo-column">
+        <h2>PREMIUM SELECTION</h2>
+        <article class="selection-card premium-card" data-selection="premium">
+          <div class="premium-logo" aria-hidden="true">♫</div>
+          <h3>What's Your Vibe?</h3>
+          <p class="subtitle">Pick the genres that speak to you.</p>
+          <div class="counter-line">
+            <span>Your favourite genres</span>
+            <strong class="selection-counter">2 / 6 selected</strong>
+          </div>
+          <div class="genre-grid premium-list">
+            <label class="genre-card pop-card">
+              <input type="checkbox" value="Pop">
+              <span class="genre-tile-icon">♫</span><span class="genre-tile-name">Pop</span><span class="genre-check"></span>
+            </label>
+            <label class="genre-card rock-card selected">
+              <input type="checkbox" value="Rock" checked>
+              <span class="genre-tile-icon">♬</span><span class="genre-tile-name">Rock</span><span class="genre-check"></span>
+            </label>
+            <label class="genre-card jazz-card selected">
+              <input type="checkbox" value="Jazz" checked>
+              <span class="genre-tile-icon">♧</span><span class="genre-tile-name">Jazz</span><span class="genre-check"></span>
+            </label>
+            <label class="genre-card classical-card">
+              <input type="checkbox" value="Classical">
+              <span class="genre-tile-icon">◉</span><span class="genre-tile-name">Classical</span><span class="genre-check"></span>
+            </label>
+            <label class="genre-card hiphop-card">
+              <input type="checkbox" value="Hip-Hop">
+              <span class="genre-tile-icon">♩</span><span class="genre-tile-name">Hip-Hop</span><span class="genre-check"></span>
+            </label>
+            <label class="genre-card electronic-card">
+              <input type="checkbox" value="Electronic">
+              <span class="genre-tile-icon">▥</span><span class="genre-tile-name">Electronic</span><span class="genre-check"></span>
+            </label>
+          </div>
+          <button class="continue-btn premium-continue" type="button">Continue <span>→</span></button>
+          <p class="selection-message premium-message" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <div class="inspiration">FOLLOW FOR MORE UI INSPIRATION</div>
+
+    <section class="code-panels" aria-label="Code excerpts visible in the video">
+      <article class="code-panel">
+        <div class="code-heading"><i></i><i></i><i></i><span>HTML</span></div>
+        <pre><code>&lt;section class="ui-card premium-card"&gt;
+  &lt;span class="selection-counter"&gt;
+    &lt;strong id="selected-count"&gt;2
+    &lt;/strong&gt; / 6 selected
+  &lt;/span&gt;
+  &lt;div class="category-grid premium-list"&gt;
+    &lt;label class="genre-card"&gt;
+      &lt;input type="checkbox" value="Pop"&gt;
+      &lt;span class="genre-icon pop-icon"&gt;&lt;/span&gt;
+      &lt;span class="genre-name"&gt;Pop&lt;/span&gt;
+      &lt;span class="genre-check"&gt;&lt;/span&gt;
+    &lt;/label&gt;
+  &lt;/div&gt;
+  &lt;button class="next-btn premium-btn"&gt;
+    Continue
+  &lt;/button&gt;
+&lt;/section&gt;</code></pre>
+      </article>
+      <article class="code-panel">
+        <div class="code-heading"><i></i><i></i><i></i><span>CSS</span></div>
+        <pre><code>.selection-counter {
+  background: #f1eafe;
+  color: #7c3aed;
+}
+
+.genre-card:has(input:checked) {
+  border-color: #8b5cf6;
+  background: linear-gradient(135deg,
+    #7c3aed, #5a45df, #4c23ad);
+  box-shadow: 0 8px 22px rgba(124,58,237,.20);
+}
+
+.genre-card input:checked ~ .genre-check {
+  animation: checkPop .35s ease;
+  box-shadow: 2px 2px 2px rgba(0,0,0,.1),
+    inset -2px -2px 2px 0 rgba(255,255,255,.26);
+  background: linear-gradient(135deg,
+    #451794, #5a45df, #4c23ad);
+}</code></pre>
+      </article>
+      <article class="code-panel js-panel">
+        <div class="code-heading"><i></i><i></i><i></i><span>JavaScript</span></div>
+        <pre><code>premiumCheckboxes.forEach(checkbox =&gt; {
+  checkbox.addEventListener("change", () =&gt; {
+    updateCounter();
+    premiumMessage.textContent = "";
+    premiumMessage.classList.remove("success", "error");
+  });
+});</code></pre>
+      </article>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
